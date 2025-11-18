@@ -1,0 +1,13 @@
+{
+  "name": "entrega-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-handlebars": "^7.0.7",
+    "socket.io": "^4.7.1"
+  }
+}
